@@ -1,0 +1,53 @@
+{
+  "player": [
+    "player_idle.png",
+    "player_run.png",
+    "player_attack.png",
+    "player_parry.png",
+    "player_dash.png",
+    "player_hurt.png",
+    "player_execution.png"
+  ],
+  "enemies": {
+    "melee": [
+      "melee_idle.png",
+      "melee_move.png",
+      "melee_windup.png",
+      "melee_guard.png",
+      "melee_hurt.png",
+      "melee_stagger.png"
+    ],
+    "ranged": [
+      "ranged_idle.png",
+      "ranged_move.png",
+      "ranged_windup.png",
+      "ranged_guard.png",
+      "ranged_hurt.png",
+      "ranged_stagger.png"
+    ],
+    "shield": [
+      "shield_idle.png",
+      "shield_move.png",
+      "shield_windup.png",
+      "shield_guard.png",
+      "shield_hurt.png",
+      "shield_stagger.png"
+    ],
+    "dasher": [
+      "dasher_idle.png",
+      "dasher_move.png",
+      "dasher_windup.png",
+      "dasher_guard.png",
+      "dasher_hurt.png",
+      "dasher_stagger.png"
+    ],
+    "boss": [
+      "boss_idle.png",
+      "boss_move.png",
+      "boss_windup.png",
+      "boss_guard.png",
+      "boss_hurt.png",
+      "boss_stagger.png"
+    ]
+  }
+}

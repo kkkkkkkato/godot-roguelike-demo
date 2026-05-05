@@ -1,0 +1,25 @@
+# Godot editor cache and local machine state
+.godot/
+.import/
+*.tmp
+
+# Godot exports and build artifacts
+export.cfg
+export_presets.cfg
+build/
+dist/
+exports/
+*.pck
+*.exe
+*.app
+*.zip
+
+# Logs and OS/editor noise
+*.log
+.DS_Store
+Thumbs.db
+
+# Non-game scratch/doc artifacts in this workspace
+doc_work/
+generate_similarity_triangles_ppt.ps1
+相似三角形的经典模型与应用_教学设计.pptx
